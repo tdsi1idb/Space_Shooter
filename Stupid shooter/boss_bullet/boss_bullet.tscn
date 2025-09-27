@@ -1,0 +1,21 @@
+[gd_scene load_steps=4 format=3 uid="uid://crivge5uuqim4"]
+
+[ext_resource type="Script" uid="uid://beiy14cwrgf36" path="res://boss_bullet/boss_bullet.gd" id="1_yu4ns"]
+[ext_resource type="Texture2D" uid="uid://b4uoqevmfcol0" path="res://boss_bullet/Background.png" id="2_yu4ns"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_yu4ns"]
+size = Vector2(6, 19)
+
+[node name="boss_bullet" type="Area2D"]
+position = Vector2(-1, 0)
+script = ExtResource("1_yu4ns")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, -1.5)
+shape = SubResource("RectangleShape2D_yu4ns")
+
+[node name="Background" type="Sprite2D" parent="."]
+position = Vector2(0.059409812, -1.7476039)
+rotation = -1.5707964
+scale = Vector2(0.07462524, 0.057995297)
+texture = ExtResource("2_yu4ns")

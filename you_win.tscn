@@ -1,0 +1,10 @@
+[gd_scene load_steps=2 format=3 uid="uid://d357iu484oi7n"]
+
+[ext_resource type="Texture2D" uid="uid://0xlkbirqf43x" path="res://Background/uwin.png" id="1_w5032"]
+
+[node name="You win" type="Node2D"]
+
+[node name="Uwin" type="Sprite2D" parent="."]
+position = Vector2(3.0000005, 1)
+scale = Vector2(0.48091853, 0.59102565)
+texture = ExtResource("1_w5032")

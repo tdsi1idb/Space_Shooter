@@ -1,0 +1,55 @@
+[gd_scene load_steps=10 format=3 uid="uid://clcibbjxcmhnr"]
+
+[ext_resource type="PackedScene" uid="uid://d1hht2q0toygu" path="res://background.tscn" id="1_7mycd"]
+[ext_resource type="PackedScene" uid="uid://dxrvi0arr7cag" path="res://Space.tscn" id="2_272bh"]
+[ext_resource type="PackedScene" uid="uid://b3xwb1lf8c3x6" path="res://Player/player.tscn" id="2_lquwl"]
+[ext_resource type="Script" uid="uid://b1be5rfmslpic" path="res://small_s_hips.gd" id="5_7mycd"]
+[ext_resource type="PackedScene" uid="uid://cbwn7xs0xyild" path="res://enemy_spawner.tscn" id="5_lquwl"]
+[ext_resource type="PackedScene" uid="uid://b4bvaxydvakee" path="res://ui.tscn" id="6_7mycd"]
+[ext_resource type="PackedScene" uid="uid://c6nabsyixref5" path="res://music.tscn" id="7_5vw27"]
+[ext_resource type="AudioStream" uid="uid://b4pvhmnk4icfl" path="res://Player/beaa-0692-4634-b7e8-dc4baeb5065f.mp3" id="8_kek77"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5vw27"]
+size = Vector2(400, 6.499984)
+
+[node name="Main" type="Node2D"]
+
+[node name="Background" parent="." instance=ExtResource("1_7mycd")]
+
+[node name="Space" parent="." instance=ExtResource("2_272bh")]
+
+[node name="Bar\'s Area" type="Area2D" parent="Space"]
+position = Vector2(0, -6.1035156e-05)
+scale = Vector2(1, 1.0000001)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Space/Bar\'s Area"]
+position = Vector2(200, 548.75)
+shape = SubResource("RectangleShape2D_5vw27")
+
+[node name="Player" parent="Space" instance=ExtResource("2_lquwl")]
+position = Vector2(200, 584)
+
+[node name="Enemies" type="Node" parent="Space"]
+
+[node name="Enemy_Spawner" parent="Space" instance=ExtResource("5_lquwl")]
+
+[node name="bossBullets" type="Node" parent="Space"]
+
+[node name="SmallSHips" type="Node" parent="Space"]
+script = ExtResource("5_7mycd")
+
+[node name="UI" parent="Space" instance=ExtResource("6_7mycd")]
+
+[node name="Orb" type="Node" parent="Space"]
+
+[node name="Bullets" type="Node" parent="Space"]
+
+[node name="Blast" type="Node" parent="Space"]
+
+[node name="Win" type="Node2D" parent="Space"]
+
+[node name="Music" parent="." instance=ExtResource("7_5vw27")]
+stream = ExtResource("8_kek77")
+volume_db = 2.796
+autoplay = true
+parameters/looping = true

@@ -1,0 +1,19 @@
+[gd_scene load_steps=3 format=3 uid="uid://ceyk06vf7sqa6"]
+
+[ext_resource type="Script" uid="uid://dduhhc2xbpkcr" path="res://boss.gd" id="1_6xxrv"]
+[ext_resource type="Texture2D" uid="uid://diq2no02vppif" path="res://bosS.png" id="2_6xxrv"]
+
+[node name="Boss" type="Area2D"]
+script = ExtResource("1_6xxrv")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="."]
+position = Vector2(-192, 3)
+polygon = PackedVector2Array(190, 1, 117, 34, 109, 62, 110, 101, 134, 73, 153, 85, 171, 103, 171, 123, 191, 151, 203, 127, 205, 116, 211, 100, 221, 85, 244, 73, 272, 103, 271, 39, 253, 29)
+
+[node name="BosS" type="Sprite2D" parent="."]
+position = Vector2(-2.9999847, 99)
+rotation = 3.1415927
+scale = Vector2(0.87096775, 0.76778245)
+texture = ExtResource("2_6xxrv")
+
+[connection signal="area_entered" from="." to="." method="_on_area_entered"]

@@ -1,0 +1,19 @@
+[gd_scene load_steps=3 format=3 uid="uid://b7weqk8jkrk1u"]
+
+[ext_resource type="Script" uid="uid://bgj6brxndtqsj" path="res://Smallship/small_ship.gd" id="1_dud0s"]
+[ext_resource type="Texture2D" uid="uid://bu3p5if8ig5j0" path="res://Enemy/PikPng.com_pixel-spaceship-png_3880069.png" id="2_dud0s"]
+
+[node name="Small_Ship" type="Area2D"]
+script = ExtResource("1_dud0s")
+
+[node name="PikPng_comPixelSpaceshipPng3880069" type="Sprite2D" parent="."]
+position = Vector2(-3.8146973e-06, -3)
+rotation = 3.1415927
+scale = Vector2(0.12182396, 0.101487525)
+texture = ExtResource("2_dud0s")
+
+[node name="CollisionShape2D" type="CollisionPolygon2D" parent="."]
+rotation = 3.1415927
+polygon = PackedVector2Array(-25, 16, -15, 16, 15, 16, 25, 16, 25, 6, 5, -14, -5, -14, -25, 6)
+
+[connection signal="area_entered" from="." to="." method="_on_area_entered"]

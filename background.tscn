@@ -1,0 +1,34 @@
+[gd_scene load_steps=5 format=3 uid="uid://d1hht2q0toygu"]
+
+[ext_resource type="Texture2D" uid="uid://bkf7ttxckliyt" path="res://Background/background-purple.png" id="1_oabld"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_oabld"]
+atlas = ExtResource("1_oabld")
+region = Rect2(0, 0, 318, 639)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_i7s6n"]
+atlas = ExtResource("1_oabld")
+region = Rect2(318, 0, 318, 639)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_bho85"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_oabld")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_i7s6n")
+}],
+"loop": true,
+"name": &"default",
+"speed": 10.0
+}]
+
+[node name="Background" type="AnimatedSprite2D"]
+modulate = Color(0.5370987, 0.5370987, 0.5370987, 1)
+visibility_layer = 1023
+position = Vector2(208, 376)
+scale = Vector2(1.3584907, 1.2028607)
+sprite_frames = SubResource("SpriteFrames_bho85")
+autoplay = "default"
+frame_progress = 0.2768599

@@ -1,0 +1,24 @@
+[gd_scene load_steps=3 format=3 uid="uid://ujpka6im72r2"]
+
+[ext_resource type="Script" uid="uid://bwuitxnjbiupy" path="res://play.gd" id="1_lti8b"]
+[ext_resource type="Texture2D" uid="uid://hg5xsorn1hdv" path="res://Background/beautiful-space-background-vector.jpg" id="1_ouk20"]
+
+[node name="Menu" type="CanvasLayer"]
+
+[node name="BeautifulSpaceBackgroundVector" type="Sprite2D" parent="."]
+position = Vector2(202, 322)
+scale = Vector2(0.27482992, 0.66530615)
+texture = ExtResource("1_ouk20")
+
+[node name="Play" type="Button" parent="."]
+offset_left = 85.0
+offset_top = 298.0
+offset_right = 323.0
+offset_bottom = 369.0
+theme_override_font_sizes/font_size = 45
+text = "Play"
+script = ExtResource("1_lti8b")
+
+[node name="Node" type="Node" parent="."]
+
+[connection signal="pressed" from="Play" to="Play" method="_on_pressed"]

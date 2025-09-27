@@ -1,0 +1,21 @@
+[gd_scene load_steps=3 format=3 uid="uid://ccesyornaq0wk"]
+
+[ext_resource type="Script" uid="uid://bxrb2t8ye6xbv" path="res://enemy.gd" id="1_4gyqm"]
+[ext_resource type="Texture2D" uid="uid://by2oio03clfd0" path="res://Enemy/Enemy.png" id="2_4gyqm"]
+
+[node name="Enemy" type="Area2D"]
+position = Vector2(0, 8)
+script = ExtResource("1_4gyqm")
+
+[node name="Enemy" type="Sprite2D" parent="."]
+position = Vector2(2.3841858e-07, 0)
+rotation = 3.1415927
+scale = Vector2(0.12302632, 0.13594736)
+texture = ExtResource("2_4gyqm")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="."]
+position = Vector2(0.20000015, 1.5029289)
+scale = Vector2(0.82812494, 0.8034668)
+polygon = PackedVector2Array(0, 16, 28.739626, -11.827407, -0.24150965, -31.741112, -29.222647, -11.827407)
+
+[connection signal="area_entered" from="." to="." method="_on_area_entered"]

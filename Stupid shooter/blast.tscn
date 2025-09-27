@@ -1,0 +1,78 @@
+[gd_scene load_steps=12 format=3 uid="uid://4sy6re7us2q"]
+
+[ext_resource type="Texture2D" uid="uid://dg2m522803wyt" path="res://Blast.png" id="1_e54xe"]
+[ext_resource type="Script" uid="uid://bqoumnbwfq4hx" path="res://blast.gd" id="2_l5868"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_l5868"]
+atlas = ExtResource("1_e54xe")
+region = Rect2(0, 0, 409, 397)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4nsg3"]
+atlas = ExtResource("1_e54xe")
+region = Rect2(409, 0, 409, 397)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x7jdf"]
+atlas = ExtResource("1_e54xe")
+region = Rect2(818, 0, 409, 397)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hqdle"]
+atlas = ExtResource("1_e54xe")
+region = Rect2(1227, 0, 409, 397)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xpfv5"]
+atlas = ExtResource("1_e54xe")
+region = Rect2(0, 397, 409, 397)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ftp7u"]
+atlas = ExtResource("1_e54xe")
+region = Rect2(409, 397, 409, 397)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uvejd"]
+atlas = ExtResource("1_e54xe")
+region = Rect2(818, 397, 409, 397)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pxgpi"]
+atlas = ExtResource("1_e54xe")
+region = Rect2(1227, 397, 409, 397)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_baruv"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_l5868")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4nsg3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_x7jdf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hqdle")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xpfv5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ftp7u")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_uvejd")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pxgpi")
+}],
+"loop": false,
+"name": &"Blast",
+"speed": 7.0
+}]
+
+[node name="Blast" type="AnimatedSprite2D"]
+position = Vector2(189, 197)
+scale = Vector2(0.589463, 0.5980176)
+sprite_frames = SubResource("SpriteFrames_baruv")
+animation = &"Blast"
+frame = 7
+frame_progress = 1.0
+speed_scale = 2.0
+script = ExtResource("2_l5868")
